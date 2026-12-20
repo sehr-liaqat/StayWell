@@ -19,7 +19,7 @@ StayWell is a Medicine Reminder app built with Flutter and Dart. It was made as 
 - State management: Provider
 - Local storage: shared_preferences
 - Notifications: flutter_local_notifications + timezone (Asia/Karachi)
-- Font: Poppins (google_fonts), date formatting: intl
+- Font: Poppins (bundled in assets/fonts), date formatting: intl
 
 ## Project structure
 ```
@@ -48,8 +48,3 @@ lib/
 - Login with cloud sync across devices
 - Dark theme
 - Multiple times per day in one medicine entry
-
-## Team
-- [Member name]
-- [Member name]
-- [Member name]
